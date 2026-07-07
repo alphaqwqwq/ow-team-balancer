@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+dist/
+__pycache__/
+*.spec
+
+# Data file (contains personal player data, don't commit)
+players.json
+
+# System files
+.DS_Store
+Thumbs.db
+*.pyc
+*.pyo
